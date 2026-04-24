@@ -1,0 +1,67 @@
+📸 HOW TO ADD YOUR IMAGES - SIMPLE STEPS
+==========================================
+
+Your website is now ready to display images! Follow these simple steps:
+
+STEP 1: Prepare Your Images
+----------------------------
+You need:
+- 1 logo image (your logo)
+- 1 hero image (your best nail art photo)
+- 8 gallery images (different nail art designs)
+
+STEP 2: Rename Your Images
+---------------------------
+Rename your files exactly as shown:
+
+Logo:
+- logo.png (or logo.jpg)
+
+Hero Image:
+- hero-image.jpg
+
+Gallery Images:
+- nail-1.jpg
+- nail-2.jpg
+- nail-3.jpg
+- nail-4.jpg
+- nail-5.jpg
+- nail-6.jpg
+- nail-7.jpg
+- nail-8.jpg
+
+STEP 3: Copy Images to Folders
+-------------------------------
+Copy your images to these locations:
+
+d:\application\nailed-with-ivaa\public\logo.png
+d:\application\nailed-with-ivaa\public\hero\hero-image.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-1.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-2.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-3.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-4.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-5.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-6.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-7.jpg
+d:\application\nailed-with-ivaa\public\gallery\nail-8.jpg
+
+STEP 4: Check Your Website
+---------------------------
+Open: http://localhost:5174/
+
+Your images should now appear automatically!
+
+TIPS:
+-----
+✓ Use JPG or PNG format
+✓ Keep images under 2MB for fast loading
+✓ Square images work best (500x500px or larger)
+✓ Make sure file names match exactly (including lowercase)
+
+CURRENT STATUS:
+---------------
+✓ Folders created: public/hero and public/gallery
+✓ Website configured to display images
+✓ Placeholders shown until you add real images
+
+That's it! Just copy your images and they'll appear automatically.
